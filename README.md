@@ -12,5 +12,5 @@ A simple command-line number guessing game written in Python. The program genera
 1. Make sure Python 3 is installed on your system.
 2. Run the script from your terminal:
    ```bash
-   python number_guessing_game.py
+   python number-guessing-game.py
    
